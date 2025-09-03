@@ -1,12 +1,30 @@
+### Download _k223d_
+To make a clone of the repository _k223d_ can be done using the following commands:
+```
+git clone https://github.com/s-murfy/k223d.git
+```
+
+## Compile k223d
+_k223d_ is written in fortran and requires a fortran compiler in order to build an executable. A makefile is provided which is currently set up to compile for gfortran. However if you have an Intel Fortran compiler, open the make file and uncomment the two relavent ifort FC and FCFLAGS lines and comment the gfortran ones. To compile the k223d type in the terminal:
+```
+cd k223d/codes 
+make 
+```
+The _k223d_ should now compile. To date this has been tested using gfortran and Intel Fortran, the makefile can be easily manipulated to include other compilers. In the case of the docker example below, gfortran  libraries are preloaded into the docker environment. 
+
+## Running Notebooks
+This involves two steps 
+1. Compile _k223d_ (outlined above)
+2. Start a jupyter notebook
+
+## Open notebook 
+After compiling _k223d_ compiled the Jupyter notebooks can be opened. These are found in `notebook` folder. There are two examples provided: in the folder `planar_eg` the file _planar_mesh.ipynb_ is a workflow on how to produce a planar mesh, run _k223d_ and view the results. In the folder `EFSM_eg` the file _read_EFSM20.ipynb_ provides an example on how to read a mesh from the EFSM database, remesh it, run _k223d_, view the results and generate an file that can be viewed in QGIS. 
+
+
 # Using a Docker Container
 There are two approaches that can be used to run _k223d_ through docker. Both methods will require the installation of [docker](https://www.docker.com)
 The first and easier is to pull a container from Docker Hub at the following [repository](https://hub.docker.com/repository/docker/shanemurphy190/k223d/). The second is to build the docker image on your computer. To do this follow the instructions below. 
 
-### Download _k223d_
-Download clone _k223d_ which can be done using the following command: 
-```
-git clone https://github.com/s-murfy/k223d.git
-```
 
 ### Build Docker Image
 This can be done two ways, the first through a terminal in Docker or in a terminal of the operating system. In both cases the Docker software needs to be running. 
