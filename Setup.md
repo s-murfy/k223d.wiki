@@ -26,7 +26,7 @@ There are two approaches that can be used to run _k223d_ through docker. Both me
 The first and easier is to pull a container from Docker Hub at the following [repository](https://hub.docker.com/repository/docker/shanemurphy190/k223d/). The second is to build the docker image on your computer. To do this follow the instructions below. 
 
 
-### Build Docker Image
+## Build Docker Image
 This can be done two ways, the first through a terminal in Docker or in a terminal of the operating system. In both cases the Docker software needs to be running. 
 1. navigate to the k223d folder with the dockerfile. 
 2. Type the following into the prompt:
@@ -41,7 +41,7 @@ This can be done two ways, the first through a terminal in Docker or in a termin
 
 3. Compiling of the image can take a few minutes     
 
-### Start container
+## Start container
 With the container built we can now start the image. 
 
 To do so, either press play in docker, after which a window will appear for optional settings, click down and add `8888` for the `host port` option.
