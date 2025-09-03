@@ -60,21 +60,6 @@ In both cases lines of text are streamed to the screen either in docker or in th
 
 Copy one of them into the internet browser to start the jupyter notebook. Generally `http://127.0.0.0.1` works best. 
 
-# Running Notebooks
-This involves two steps 
-1. Compile _k223d_
-2. Start a jupyter notebook
-
-### Compile k223d
-_k223d_ is written in fortran and there needs to be compiled with a fortran compiler. In the case of the docker example we will use gfortran whose libraries are preloaded in the docker environment. To compile the k223d, click on the terminal images in the notebook. And type the following commands:
-```
-cd codes 
-make 
-```
-The _k223d_ should now compile without generating errors. 
-
-### Open notebook 
-After compiling _k223d_ compiled the Jupyter notebooks can be opened. These are found in `notebook` folder. There are two examples provided: in the folder `planar_eg` the file _planar_mesh.ipynb_ is a workflow on how to produce a planar mesh, run _k223d_ and view the results. In the folder `EFSM_eg` the file _read_EFSM20.ipynb_ provides an example on how to read a mesh from the EFSM database, remesh it, run _k223d_, view the results and generate an file that can be viewed in QGIS. 
 
 ## Exporting/Importing files from a container
 If you want to copy a file created by _k223d_ or by one of the Notebooks, right click on the file in the notebook and select download and a copy of the file will be put in your Downloads folder. 
