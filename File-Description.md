@@ -17,7 +17,7 @@ _k223d_ automatically looks for a file named _"input_file"_. Many options can be
 
 
 ### Mesh file
-_k223d_ searches for the mesh file specfied in the inputfile. _k223d_ reads in a [Legacy VTK Format](https://docs.vtk.org/en/latest/design_documents/VTKFileFormats.html), an example of how to construct a file using this format is provided in the Notebook with the corresponding python function provided as [well](notebook/notebook_utils.py#L259).  
+_k223d_ searches for the mesh file specfied in the inputfile. _k223d_ reads in a Legacy VTK Format, an example of how to construct a file using this format is provided in the Notebook with the corresponding python function provided that can be found in this [file](https://github.com/s-murfy/k223d/tree/master/notebook/local_py_scripts/notebook_utils.py#L259).  
 
 Inside the mesh file, the order of the information in the vtk is as follows:
 1) **Nodes** - an x,y,z list of the nodal coordinates
